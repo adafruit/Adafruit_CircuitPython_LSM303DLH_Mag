@@ -139,7 +139,7 @@ class LSM303DLH_Mag:
         self._lsm303mag_gauss_lsb_xy = 1100.0
         self._lsm303mag_gauss_lsb_z = 980.0
         self._mag_gain = MAGGAIN_1_3
-        self._mag_rate = MAGRATE_0_7
+        self._mag_rate = MAGRATE_15  # CRA_REG_M DO[2:0] power-on value 100
 
     @property
     def _raw_magnetic(self) -> Tuple[int, int, int]:
